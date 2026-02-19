@@ -9,5 +9,7 @@ dependencies = [
     "isort>=7.0.0",
     "langchain>=1.2.10",
     "langchain-deepseek>=1.0.1",
+    "langchain-ollama>=1.0.1",
+    "langsmith>=0.7.4",
     "python-dotenv>=1.2.1",
 ]
